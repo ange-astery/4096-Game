@@ -43,4 +43,5 @@
 
         Grid "1" *-- "*" Tile
         Direction <.. Grid
-        Grid "1" <-- "1" Game : possede
+        Game "1" *-- "1" Grid : possede
+```

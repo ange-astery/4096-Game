@@ -11,10 +11,10 @@ public:
     explicit Grid(int size = 4);
 
     void display() const;
-    bool canMove();
-    void move(Direction direction);
+    bool canMove() const;
+    int move(Direction direction);
     bool spawnTile();
-    bool checkGridSpace();
+    bool isSpaceAvailable() const;
 
 private:
     int size_;

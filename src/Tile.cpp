@@ -26,9 +26,5 @@ void Tile::setIsMerged(bool merged)
 
 bool Tile::isEmpty() const
 {
-    if (value_ == 0) {
-        return true;
-    } else {
-        return false;
-    }
+    return value_ == 0;
 }
